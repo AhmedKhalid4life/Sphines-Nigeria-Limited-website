@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | Sphines Nigeria Limited</title>
+  <meta name="description" content="Contact Sphines Nigeria Limited, 234 Aba/PH Expressway, Port Harcourt. Phone +234 803 709 4050. Email sphinesltd@yahoo.com.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body data-page="contact">
+  <div id="site-header"></div>
+  <section class="page-banner" style="background-image:url('https://images.pexels.com/photos/4883682/pexels-photo-4883682.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=700&w=1920')">
+    <div class="container"><h1>Contact Us</h1>
+      <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Contact</li></ol></nav></div>
+  </section>
+
+  <section class="block">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <div class="col-md-6 col-lg-3"><div class="contact-card"><i class="bi bi-geo-alt-fill"></i><h3 class="h5 mt-2">Head Office</h3><p class="mb-0">234 Aba/PH Expressway,<br>P.O. Box 6769, Port Harcourt,<br>Rivers State, Nigeria</p></div></div>
+        <div class="col-md-6 col-lg-3"><div class="contact-card"><i class="bi bi-telephone-fill"></i><h3 class="h5 mt-2">Phone</h3><p class="mb-0"><a href="tel:+2348037094050">+234 803 709 4050</a><br><a href="tel:+2348055801214">+234 805 580 1214</a></p></div></div>
+        <div class="col-md-6 col-lg-3"><div class="contact-card"><i class="bi bi-envelope-fill"></i><h3 class="h5 mt-2">Email</h3><p class="mb-0"><a href="mailto:sphinesltd@yahoo.com">sphinesltd@yahoo.com</a></p></div></div>
+        <div class="col-md-6 col-lg-3"><div class="contact-card"><i class="bi bi-globe"></i><h3 class="h5 mt-2">Website</h3><p class="mb-0">www.sphines.com<br><small class="text-muted">RC 118443</small></p></div></div>
+      </div>
+
+      <div class="row g-5">
+        <div class="col-lg-7">
+          <span class="eyebrow">Send an Enquiry</span>
+          <h2 class="mb-3">Let's Talk About Your Project</h2>
+          <form id="contactForm" class="row g-3 needs-validation" novalidate>
+            <div class="col-md-6"><label class="form-label" for="name">Full Name *</label><input type="text" class="form-control" id="name" name="name" required><div class="invalid-feedback">Please enter your name.</div></div>
+            <div class="col-md-6"><label class="form-label" for="company">Company</label><input type="text" class="form-control" id="company" name="company"></div>
+            <div class="col-md-6"><label class="form-label" for="email">Email *</label><input type="email" class="form-control" id="email" name="email" required><div class="invalid-feedback">Please enter a valid email.</div></div>
+            <div class="col-md-6"><label class="form-label" for="phone">Phone</label><input type="tel" class="form-control" id="phone" name="phone"></div>
+            <div class="col-12"><label class="form-label" for="subject">Service of Interest *</label>
+              <select class="form-select" id="subject" name="subject" required>
+                <option value="" selected disabled>Choose...</option>
+                <option>Pipeline Integrity &amp; Cathodic Protection</option>
+                <option>Corrosion Control, Coating &amp; Wrapping</option>
+                <option>Thermal Insulation &amp; Cladding</option>
+                <option>Mechanical &amp; Electrical / Motor Rewinding</option>
+                <option>Fabrication, Scaffolding &amp; Construction</option>
+                <option>Oilfield Manpower Supply</option>
+                <option>Technical Procurement &amp; Drilling Fluids</option>
+                <option>Other</option>
+              </select><div class="invalid-feedback">Please select a service.</div></div>
+            <div class="col-12"><label class="form-label" for="message">Message *</label><textarea class="form-control" id="message" name="message" rows="5" required></textarea><div class="invalid-feedback">Please tell us about your requirement.</div></div>
+            <div class="col-12"><button class="btn btn-accent btn-lg px-5" type="submit">Send Message</button></div>
+            <div class="col-12 d-none" id="formSuccess"><div class="alert alert-success mb-0">Thank you! Your email app should open with your message ready to send to sphinesltd@yahoo.com.</div></div>
+          </form>
+        </div>
+        <div class="col-lg-5">
+          <div class="side-card mb-4"><h4>Office Hours</h4><p class="mb-1">Monday &ndash; Friday: 8:00am &ndash; 5:00pm</p><p class="mb-3">Emergency field support available on request.</p><h4>Our Motto</h4><p class="mb-0 fst-italic">"Client satisfaction, our priority"</p></div>
+          <div class="map-wrap"><iframe title="Sphines office location, Port Harcourt" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=6.98%2C4.76%2C7.08%2C4.86&layer=mapnik"></iframe></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
